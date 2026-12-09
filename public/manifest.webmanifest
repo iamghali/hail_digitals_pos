@@ -1,10 +1,1 @@
-{
-  "name": "Hail Digitals POS",
-  "short_name": "Hail POS",
-  "description": "Integrated printing and gaming point-of-sale",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#f4f6fa",
-  "theme_color": "#09234b",
-  "icons": []
-}
+{"name":"Hail Digitals POS","short_name":"Hail POS","start_url":"/","display":"standalone","background_color":"#f4f6fa","theme_color":"#09234b","icons":[]}
