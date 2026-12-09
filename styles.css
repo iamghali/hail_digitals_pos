@@ -1,0 +1,12 @@
+:root{--navy:#09234b;--orange:#f5822a;--ink:#17243a;--muted:#667085;--paper:#f4f6fa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial, sans-serif}
+.topbar{background:#fff;border-bottom:1px solid #e5e9f0;padding:12px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy)}.brand img{width:58px;height:58px;object-fit:contain}.brand strong{display:block;letter-spacing:2px}.brand span{display:block;color:var(--orange);font-size:11px;letter-spacing:2px}
+.stage,.pill{font-size:11px;font-weight:700;letter-spacing:.7px;color:var(--navy);background:#edf2fa;border-radius:20px;padding:7px 11px}
+.container{max-width:1120px;margin:32px auto;padding:0 20px}.welcome{margin-bottom:24px}.eyebrow{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:1.6px;margin:0 0 6px}
+h1{font-size:clamp(26px,4vw,36px);color:var(--navy);margin:0 0 6px}h2{font-size:20px;color:var(--navy);margin:0}.welcome>p:last-child{color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}.stat,.panel,.notice{background:#fff;border:1px solid #e7eaf0;border-radius:14px;padding:18px}.stat span,.stat small{display:block;color:var(--muted)}.stat strong{display:block;color:var(--navy);font-size:25px;margin:8px 0}
+.panel{margin-top:20px}.panel-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.stations{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.station{border:1px solid #e7eaf0;border-radius:10px;padding:14px;display:grid;gap:5px}.station b{color:var(--navy)}.station span{color:var(--muted);font-size:14px}.station strong{color:var(--orange);font-size:14px}
+.notice{margin-top:18px;border-left:4px solid var(--orange)}.notice p{color:var(--muted);margin:6px 0 0}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.stations{grid-template-columns:repeat(2,1fr)}.container{margin:22px auto}.topbar{padding:10px 16px}.stage{font-size:9px}}
+@media(max-width:420px){.brand img{width:48px;height:48px}.brand strong{font-size:13px}.stage{max-width:110px;text-align:center}.stat{padding:14px}.stat strong{font-size:21px}}
