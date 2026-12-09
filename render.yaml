@@ -2,9 +2,9 @@ services:
   - type: web
     name: hail-digitals-pos
     runtime: node
+    plan: starter
     buildCommand: npm install
     startCommand: npm start
-    healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
@@ -15,5 +15,4 @@ services:
 
 databases:
   - name: hail-digitals-pos-db
-    databaseName: hail_digitals_pos
-    user: hail_digitals_user
+    plan: basic-256mb
