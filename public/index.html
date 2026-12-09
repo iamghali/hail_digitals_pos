@@ -1,4 +1,46 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09234b"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/styles.css"><title>Hail Digitals POS</title></head><body>
-<div class="shell"><aside class="sidebar" id="sidebar"><div class="brand"><img src="/assets/logo.webp" alt="Hail Digitals logo"><div><b>HAIL DIGITALS</b><small>INTEGRATED POS</small></div></div><p class="nav-label">MAIN MENU</p><nav>
-<button class="nav-item active" data-page="dashboard">▦ &nbsp; Dashboard</button><button class="nav-item" data-page="printing">▤ &nbsp; Printing Services</button><button class="nav-item" data-page="gaming">🎮 &nbsp; Gaming Centre</button><button class="nav-item" data-page="sales">▧ &nbsp; Sales &amp; Receipts</button><button class="nav-item" data-page="expenses">↘ &nbsp; Expenses</button><button class="nav-item" data-page="reports">▥ &nbsp; Reports</button><button class="nav-item" data-page="staff">♙ &nbsp; Staff Management</button><button class="nav-item" data-page="settings">⚙ &nbsp; Settings</button></nav><div class="side-foot">● &nbsp; Stage 2 · Interface preview</div></aside>
-<main><header class="topbar"><button id="menuToggle" class="menu-toggle">☰</button><div><small>HAIL DIGITALS</small><b id="pageTitle">Dashboard</b></div><span class="ready">● App shell ready</span></header><section class="content"><div id="pageView"></div><footer>Hail Digitals · Printing &amp; Gaming · POS development preview</footer></section></main></div><div id="scrim"></div><script src="/app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09234b">
+  <meta name="description" content="Hail Digitals integrated printing and gaming POS">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Hail Digitals POS</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/assets/logo.webp" alt="Hail Digitals logo">
+      <div><strong>HAIL DIGITALS</strong><span>INTEGRATED POS</span></div>
+    </div>
+    <span class="stage">STAGE 1 · FOUNDATION</span>
+  </header>
+  <main class="container">
+    <section class="welcome">
+      <p class="eyebrow">BUSINESS OVERVIEW</p>
+      <h1>Welcome to Hail Digitals POS</h1>
+      <p>One place to manage your printing services and gaming centre.</p>
+    </section>
+    <section class="stats">
+      <article class="stat"><span>Today's sales</span><strong>GH₵ 0.00</strong><small>Printing + Gaming</small></article>
+      <article class="stat"><span>Printing sales</span><strong>GH₵ 0.00</strong><small>Today's total</small></article>
+      <article class="stat"><span>Gaming sales</span><strong>GH₵ 0.00</strong><small>Today's total</small></article>
+      <article class="stat"><span>Active sessions</span><strong>0</strong><small>Gaming stations</small></article>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><div><p class="eyebrow">GAMING CENTRE</p><h2>Your eight gaming stations</h2></div><span class="pill">Setup preview</span></div>
+      <div class="stations">
+        <div class="station"><b>G01–G04</b><span>PS3 · 32-inch</span><strong>GH₵2 / 5 min</strong></div>
+        <div class="station"><b>G05–G06</b><span>PS4 · 43-inch</span><strong>GH₵3 / 5 min</strong></div>
+        <div class="station"><b>G07</b><span>PS5 · 50-inch</span><strong>GH₵4 / 5 min</strong></div>
+        <div class="station"><b>G08</b><span>PS5 · 65-inch</span><strong>GH₵5 / 5 min</strong></div>
+      </div>
+    </section>
+    <section class="notice"><strong>Development note</strong><p>This is the Stage 1 project foundation. The figures above are placeholders. Sales recording, staff login, gaming timers, receipts, offline transaction storage and synchronisation will be developed and tested in later stages. Do not use this version for real customer transactions.</p></section>
+    <footer>Hail Digitals · Data · Digital · Development</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
